@@ -1,3 +1,6 @@
+<img width="1366" height="768" alt="Screenshot (14)" src="https://github.com/user-attachments/assets/57903100-787c-4914-ab7a-54657c12fa6a" />
+<img width="1366" height="768" alt="Screenshot (13)" src="https://github.com/user-attachments/assets/7a99647a-0c63-4a43-825d-68e71ad8be4b" />
+<img width="1366" height="768" alt="Screenshot (12)" src="https://github.com/user-attachments/assets/16d5bd63-3551-48a8-82dd-c8c8a468aed4" />
 # 📘 AI Handbook Generator
 
 > **Transform any PDF into a comprehensive 20,000+ word handbook using AI**
@@ -244,3 +247,4 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 ## 📄 License
 
 This project is open source and available under the [MIT License](LICENSE).
+
